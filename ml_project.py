@@ -17,7 +17,7 @@ import time
 
 BASE = "https://atmos.nmsu.edu/PDS/data/PDS4/msl_rems_bundle/data_calibrated/"
 
-NUM_SOLS = 12
+NUM_SOLS = 300
 
 out = pathlib.Path("REMS_dataset")
 out.mkdir(exist_ok=True)
